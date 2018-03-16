@@ -20,6 +20,7 @@ while true do
 end
 ```
 Every element can have an `update(self)` function, which is called every time the game updates.
+Every element can also have an `draw(self)` function, which is called every time the game is drawn.
 
 ## Here are all the different types of elements:
 * [Sprites](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Sprites)
