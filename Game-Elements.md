@@ -1,5 +1,7 @@
 # Game elements
-There are different game elements you can create. They help you adding content and organize your code. Here is an example on how to make a basic game with a sprite element:
+There are different game elements you can create. They help you adding content and organize your code.
+## Basic structure
+Here is an example on how to make a basic game with a sprite element:
 ``` lua
 -- Load the engine
 os.loadAPI("engine")
@@ -19,7 +21,7 @@ end
 ```
 Every element can have an `update(self)` function, which is called every time the game updates.
 
-# Here are all the different types of elements:
+## Here are all the different types of elements:
 * [Sprites](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Sprites)
 * [Tilemaps](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps)
 * [Buttons](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Button)
