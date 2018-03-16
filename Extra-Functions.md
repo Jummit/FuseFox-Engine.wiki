@@ -10,3 +10,6 @@ local box = {
   w = 5, h = 5 -- dimensions of the box
 }
 ```
+* `moveTo(element, tilemap, movex, movey)`
+Moves element by movex, movey if there are no solid tiles on the new position.
+Works only if the element has x, y, w and h variables.
