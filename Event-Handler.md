@@ -4,7 +4,7 @@ The event handler is a very useful tool that modifies a table when events are fi
 ## The keyboard table
 In the keyboard table there is a boolean for every key on the keyboard. If the key is pressed the boolean is true.
 Here is an example on how to use it:
-` lua
+``` lua
 local textinput = ""
 while true do
   -- exiting if q is pressed
@@ -15,15 +15,15 @@ while true do
     textinput = textinput..engine.keyboard.lastChar
   end
 end
-`
+```
 
 
 ## The mouse table
 The mouse table will be updated if the mouse was dragged, clicked or if a mouse button was released.
-` lua
+``` lua
 mouse.x -- x position of the mouse
 mouse.y -- y position of the mouse
 mouse.isDown -- if the mouse is pressed
 mouse.isDragged -- if the mouse was dragged
-`
+```
 Currently, there is no difference between buttons.
