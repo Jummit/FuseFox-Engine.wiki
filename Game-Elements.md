@@ -17,6 +17,7 @@ while true do
   engine.draw(gameElements)
 end
 ```
+Every element can have an `update(self)` function, which is called every time the game updates.
 
 Here are all the different types of elements:
 
