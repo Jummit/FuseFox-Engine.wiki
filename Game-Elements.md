@@ -19,7 +19,7 @@ end
 ```
 Every element can have an `update(self)` function, which is called every time the game updates.
 
-Here are all the different types of elements:
+# Here are all the different types of elements:
 
 ## Sprites
 Sprites are images that are drawn on the screen.
