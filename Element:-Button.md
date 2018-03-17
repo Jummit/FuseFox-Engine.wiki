@@ -1,5 +1,4 @@
-# Button
-A button you can press
+## A button you can press
 ## Variables
 * `x` and `y`: position of the button
 * `w` and `h`: width and height of the button
