@@ -1,5 +1,4 @@
-# How to create a tilemap
-In this tutorial you will learn how to add a tilemap to your game.
+## In this tutorial you will learn how to add a tilemap to your game.
 If you don't have a basic program where you could implement a tilemap, here is one that I will use;
 
 ``` lua
