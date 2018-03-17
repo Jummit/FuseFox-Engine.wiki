@@ -18,7 +18,7 @@ player = engine.elements.sprite({
   end
 })
 ```
-In this code, the movement is hard coded and does not look if the player can move through the tiles where it goes. We can change this by using the [`moveTo(element, tilemap, xmove, ymove)` function](https://github.com/Jummit/Pinwyn-Engine/wiki/Extra-Functions).
+In this code, the movement is hard coded and does not respect solid tiles. We can change this by using the [`moveTo(element, tilemap, xmove, ymove)` function](https://github.com/Jummit/Pinwyn-Engine/wiki/Extra-Functions).
 Instead of `self.y = self.y + 1` we use `engine.moveTo(self, gameElements.tilemap, 0, 1)`
 Here is what the code looks like after the changes:
 ``` lua
