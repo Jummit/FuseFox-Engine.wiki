@@ -1,5 +1,4 @@
-# Sprites
-Sprites are images that are drawn on the screen.
+## Sprites are images that are drawn on the screen.
 ## Variables
 * `path`: the path to the image file
 * `x`: the x position of the sprite
