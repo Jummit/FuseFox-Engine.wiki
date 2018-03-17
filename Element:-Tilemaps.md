@@ -1,5 +1,4 @@
-# Tilemap
-A grid of tiles with a texture.
+## A grid of tiles with a texture.
 ## Variables
 * `tileset`: a table with indexes for tile names, and values with the texture and data of the tile
 Example of a tileset
