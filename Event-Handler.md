@@ -1,5 +1,4 @@
-# The event handler
-The event handler is a very useful tool that modifies a table when events are fired.
+## The event handler is a very useful tool that modifies a table when events are fired.
 
 ## The keyboard table
 In the keyboard table there is a boolean for every key on the keyboard. If the key is pressed the boolean is true.
