@@ -24,5 +24,6 @@ mouse.x -- x position of the mouse
 mouse.y -- y position of the mouse
 mouse.isDown -- if the mouse is pressed
 mouse.isDragged -- if the mouse was dragged
+mouse.button -- the button of the mouse which is down
+-- mouse.button can be "right", "left" or "other"
 ```
-Currently, there is no difference between buttons.
