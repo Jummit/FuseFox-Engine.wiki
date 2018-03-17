@@ -1,5 +1,5 @@
-# How to set up a tilemap with raytracing
-In this tutorial you will learn how to add shadows and lights to your tilemap. If you don't have a tilemap, check out [this tutorial](https://github.com/Jummit/Pinwyn-Engine/wiki/Tutorial:-How-to-create-a-tilemap).
+## In this tutorial you will learn how to add shadows and lights to your tilemap.
+If you don't have a tilemap, check out [this tutorial](https://github.com/Jummit/Pinwyn-Engine/wiki/Tutorial:-How-to-create-a-tilemap).
 We have our tilemap element here;
 ``` lua
   tilemap = engine.elements.tilemap({
