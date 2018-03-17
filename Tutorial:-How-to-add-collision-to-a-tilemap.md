@@ -40,3 +40,4 @@ player = engine.elements.sprite({
   end
 })
 ```
+### And that's it! The player now has pixel precise collision with the tilemap.
