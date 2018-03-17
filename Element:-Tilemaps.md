@@ -28,3 +28,5 @@ Sets a tile on position x, y
 `self:setRectangle(x, y, w, h, tile)`
 Fills a box positioned on x, y, with the width and height of w, h with the tile tile
 `self:getTile(x, y)` returns the tile on position x, y
+`self:saveTilemap(path)` saves the current map to path
+`self:loadTilemap(path)` loads a map from a path. If path is a table, it will load the map from the table.
