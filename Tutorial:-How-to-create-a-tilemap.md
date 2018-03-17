@@ -53,8 +53,9 @@ tileset = {
 ```
 #### The generate function
 This is an optional function that is called once before you can interact with the map, so you can edit it and generate the terrain/load your level. Here is what I have done:
+``` lua
 generate = function(self)
-  -- first, we fill out the whole tilemap
+  -- firsThe next part will show you how you can add collision to tilemapst, we fill out the whole tilemap
   [self:setRectangle(1, 1, engine.width, engine.height, "floor")](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps#methods)
 
   -- then, we add some rectangles on random positions
@@ -62,4 +63,5 @@ generate = function(self)
     [self:setRectangle(math.random(1, engine.width-4), math.random(1, engine.height-3), 4, 3, "wall")](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps#methods)
   end
 end
+```
 Now we have our tilemap showing on the screen! The next part will show you how you can add collision to tilemaps.
