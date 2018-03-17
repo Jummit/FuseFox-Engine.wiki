@@ -19,9 +19,9 @@ while true do
   engine.draw(gameElements)
 end
 ```
-### elements can have an `update(self)` function
+### Elements can have an `update(self)` function
 which is called every time the game updates.
-### elements can also have an `draw(self)` function
+### Elements can also have an `draw(self)` function
 which is called every time the game is drawn.
 ### Elements can also have a priority variable:
 If it is true, the element will be drawn after ever other element.
