@@ -1,6 +1,7 @@
 # How to create a tilemap
 In this tutorial you will learn how to add a tilemap to your game.
 If you don't have a basic program where you could implement a tilemap, here is one that I will use;
+
 ´´´ lua
 os.loadAPI("engine")
 
@@ -28,12 +29,15 @@ while true do
   engine.draw(gameElements)
 end
 ´´´
+
 You have to create a new [tilemap game element](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps). Lets start by adding this to our gameElements table;
+
 ``` lua
 tilemap = engine.elements.tilemap({
     
 })
 ```
+
 ### Now we only have add these variables:
 #### The tileset
 The tileset is a table where you store all the tiles and there information for easy access. Here is the tileset we will use:
