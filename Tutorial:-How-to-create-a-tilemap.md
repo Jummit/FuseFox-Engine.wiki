@@ -56,12 +56,13 @@ This is an optional function that is called once before you can interact with th
 ``` lua
 generate = function(self)
   -- firsThe next part will show you how you can add collision to tilemapst, we fill out the whole tilemap
-  [self:setRectangle(1, 1, engine.width, engine.height, "floor")](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps#methods)
+  self:setRectangle(1, 1, engine.width, engine.height, "floor")
 
   -- then, we add some rectangles on random positions
   for i = 1, 10 do
-    [self:setRectangle(math.random(1, engine.width-4), math.random(1, engine.height-3), 4, 3, "wall")](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps#methods)
+    self:setRectangle(math.random(1, engine.width-4), math.random(1, engine.height-3), 4, 3, "wall")
   end
 end
 ```
+For more details on the methods of the tilemap, visit [this page](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps#methods).
 Now we have our tilemap showing on the screen! The next part will show you how you can add collision to tilemaps.
