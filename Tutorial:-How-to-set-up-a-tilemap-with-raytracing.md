@@ -50,5 +50,5 @@ player = engine.elements.sprite({
     gameElements.tilemap.lightSource.y = self.y
   end
 })
-### And that' it! You have a player on the screen, lightning the tilemap where he stands.
 ```
+### And that' it! You have a player on the screen, lightning the tilemap where he stands.
