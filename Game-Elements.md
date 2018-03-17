@@ -1,5 +1,4 @@
-# Game elements
-There are different game elements you can create. They help you adding content and organize your code.
+## There are different game elements you can create. They help you adding content and organize your code.
 ## Basic structure
 Here is an example on how to make a basic game with a sprite element:
 ``` lua
