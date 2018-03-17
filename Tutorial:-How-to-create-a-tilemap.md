@@ -2,7 +2,7 @@
 In this tutorial you will learn how to add a tilemap to your game.
 If you don't have a basic program where you could implement a tilemap, here is one that I will use;
 
-´´´ lua
+``` lua
 os.loadAPI("engine")
 
 gameElements = {
@@ -28,7 +28,7 @@ while true do
   engine.update(gameElements, 0.06, function() if engine.keyboard.q then engine.quit() end end)
   engine.draw(gameElements)
 end
-´´´
+```
 
 You have to create a new [tilemap game element](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps). Lets start by adding this to our gameElements table;
 
