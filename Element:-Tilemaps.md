@@ -1,8 +1,10 @@
 ## A grid of tiles with a texture.
 ## Variables
 * `tileset`: a table with indexes for tile names, and values with the texture and data of the tile
+look at the example too see the layout
 * `dynamicLight`: if the tilemap should be rendered with shadows using raytracing
 * `lightSource`: only needed if dynamicLight is true; a table
+look at the example too see the layout
 * generate: function that is called once. Here you can put the code that generates the map.
 ## Methods
 `self:setTile(x, y, tile)`
@@ -29,6 +31,7 @@ loads a map from a path. If path is a table, it will load the map from the table
 ``` lua
 elements = {
   engine.elements.tilemap({
+    dynamicLight = true,
     -- tileset:
       -- bc is the background color
       -- tc is the text color
