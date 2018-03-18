@@ -1,9 +1,11 @@
 ## A grid of tiles with a texture.
 ## Variables
 * `tileset`: a table with indexes for tile names, and values with the texture and data of the tile
+
 look at the example too see the layout
 * `dynamicLight`: if the tilemap should be rendered with shadows using raytracing
 * `lightSource`: only needed if dynamicLight is true; a table
+
 look at the example too see the layout
 * generate: function that is called once. Here you can put the code that generates the map.
 ## Methods
