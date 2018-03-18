@@ -13,10 +13,7 @@ gameElements = {
   })
 }
 
-while true do
-  engine.update(gameElements, 0.06)
-  engine.draw(gameElements)
-end
+engine.run(gameElements, 0.06)
 ```
 ### Elements can have an `update(self)` function
 which is called every time the game updates.
