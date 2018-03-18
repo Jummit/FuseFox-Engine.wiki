@@ -32,7 +32,7 @@ loads a map from a path. If path is a table, it will load the map from the table
 ## Example
 ``` lua
 elements = {
-  engine.elements.tilemap({
+  tilemap = engine.elements.tilemap({
     dynamicLight = true,
     -- tileset:
       -- bc is the background color
