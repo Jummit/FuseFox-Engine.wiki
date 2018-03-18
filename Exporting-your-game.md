@@ -4,4 +4,4 @@ Run `engine <pathToGameFile> [pathToOutput]`
 
 If you don't specify the pathToOutput, it will export it to pathToGameFile.pin.
 
-### Warning: this only works if your game is only one file and if your first line is `os.loadAPI("engine")`!
+### Warning: this only works if your game doesn't rely on other files and if your first line is `os.loadAPI("engine")`!
