@@ -8,7 +8,7 @@
 * [Button](https://github.com/Jummit/FuseFox-Engine/wiki/Element:-Button)
 ## Other wiki pages:
 * [Exporting your game](https://github.com/Jummit/FuseFox-Engine/wiki/Exporting-your-game)
-* [Extra functions](https://github.com/Jummit/FuseFox-Engine/wiki/Extra-Functions)
+* [The quit function](https://github.com/Jummit/FuseFox-Engine/wiki/Quit)
 * [The event handler](https://github.com/Jummit/FuseFox-Engine/wiki/Event-Handler)
 ## Tutorial pages:
 * [How to start](https://github.com/Jummit/FuseFox-Engine/wiki/Tutorial:-How-to-start)
