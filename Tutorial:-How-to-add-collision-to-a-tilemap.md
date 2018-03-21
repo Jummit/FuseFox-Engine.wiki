@@ -4,7 +4,7 @@ I will use my player sprite element:
 player = engine.elements.sprite({
   path = "player.nfp",
   x = 10, y = 10,
-  update = function(self)
+  timedUpdate = function(self)
     -- player movement
     if engine.keyboard.up then
       self.y = self.y - 1
@@ -27,7 +27,7 @@ Here is what the code looks like after the changes:
 player = engine.elements.sprite({
   path = "player.nfp",
   x = 10, y = 10,
-  update = function(self)
+  timedUpdate = function(self)
     local tilemap = gameElements.tilemap
     -- player movement
     if engine.keyboard.up then
