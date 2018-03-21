@@ -6,7 +6,7 @@ look at the example too see the layout
 * `dynamicLight`: if the tilemap should be rendered with shadows using raytracing
 * `lightSource`: only needed if dynamicLight is true; a table
 
-look at the example too see the layout
+look at the example to see the layout
 * generate: function that is called once. Here you can put the code that generates the map.
 ## Methods
 `self:setTile(x, y, tile)`
