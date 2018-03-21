@@ -4,7 +4,12 @@
 A game program is split into two halfs:
 The game element table, where every element (like tilemaps, sprites and so on) that will be in the game is created.
 
-We first create a elements table;
+
+First we load the engine:
+``` lua
+os.loadAPI("engine")
+```
+Then we create a elements table:
 ``` lua
 -- game elements table
 gameElements = {
