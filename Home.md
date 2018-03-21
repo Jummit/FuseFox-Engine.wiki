@@ -22,7 +22,8 @@ gameElements = {
       elseif engine.keyboard.right then
         self.x = self.x + 1
       end
-    end
+    end,
+    timedUpdate = true -- update after certain intervals
   })
 }
 ```
