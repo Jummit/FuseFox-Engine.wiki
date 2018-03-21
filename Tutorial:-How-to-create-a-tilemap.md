@@ -5,28 +5,9 @@ If you don't have a basic program where you could implement a tilemap, here is o
 os.loadAPI("engine")
 
 gameElements = {
-  player = engine.elements.sprite({
-    path = "player.nfp",
-    x = 10, y = 10,
-    update = function(self)
-      -- player movement
-      if engine.keyboard.up then
-        self.y = self.y + -1
-      elseif engine.keyboard.down then
-        self.y = self.y + 1
-      elseif engine.keyboard.left then
-        self.x = self.x -1
-      elseif engine.keyboard.right then
-        self.x = self.x + 1
-      end
-    end
-  })
 }
 
-while true do
-  engine.update(gameElements, 0.06, function() if engine.keyboard.q then engine.quit() end end)
-  engine.draw(gameElements)
-end
+engine.run(gameElements, 0.05, function() if engine.keyboard.q then engine.quit() end end)
 ```
 
 You have to create a new [tilemap game element](https://github.com/Jummit/Pinwyn-Engine/wiki/Element:-Tilemaps). Lets start by adding this to our gameElements table;
