@@ -3,7 +3,8 @@
 
 A game program is split into two halfs:
 The game element table, where every element (like tilemaps, sprites and so on) that will be in the game is created.
-Here is an example:
+
+We first create a elements table;
 ``` lua
 -- game elements table
 gameElements = {
@@ -27,7 +28,7 @@ gameElements = {
   })
 }
 ```
-Now we just have to call engine.run, which will start the game and loop through draw and update for us!
+Now we just have to call engine.run, which will start the game and draw and update the elements for us!
 ``` lua
 -- start the game!
 engine.run(
@@ -41,4 +42,4 @@ engine.run(
 )
 ```
 
-You can look for other element types in the wiki.
+Explore the wiki and search for other elements, functions and variables. The main wiki page has a index of all the pages.
