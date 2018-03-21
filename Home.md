@@ -1,6 +1,7 @@
 # Welcome to the Pinwyn-Engine wiki!
 
 ## Element wiki pages:
+* [About elements](https://github.com/Jummit/FuseFox-Engine/wiki/Game-Elements)
 * [Bullet](https://github.com/Jummit/FuseFox-Engine/wiki/Element:-Bullet)
 * [Sprite](https://github.com/Jummit/FuseFox-Engine/wiki/Element:-Sprite)
 * [Tilemap](https://github.com/Jummit/FuseFox-Engine/wiki/Element:-Tilemap)
